@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `5.25.0` (2026-10-29)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 23,872 · **Forks**: 2,673 · **Open issues**: 3,742 · **Contributors**: 505
+- **Stars**: 23,874 · **Forks**: 2,675 · **Open issues**: 3,744 · **Contributors**: 505
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 4724 · **Open PRs**: 68 · **Closed issues**: 3312 · **Open issues**: 430 · **Commits**: 6945
+- **Releases**: 144 · **Merged PRs**: 4725 · **Open PRs**: 71 · **Closed issues**: 3312 · **Open issues**: 432 · **Commits**: 6946
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 39 | 32 | 6 | 14 | 42 |
-| last60d | 2026-10-14 | 2 | 120 | 39 | 23 | 26 | 132 |
-| 90d | 2026-09-14 | 3 | 164 | 45 | 47 | 32 | 178 |
-| last180d | 2026-06-16 | 4 | 207 | 51 | 114 | 42 | 217 |
-| 360d | 2025-12-18 | 7 | 277 | 61 | 228 | 52 | 277 |
-| last720d | 2024-12-23 | 13 | 380 | 65 | 297 | 81 | 403 |
+| 30d | 2026-11-14 | 1 | 37 | 35 | 6 | 15 | 43 |
+| last60d | 2026-10-15 | 2 | 117 | 42 | 23 | 28 | 133 |
+| 90d | 2026-09-15 | 3 | 165 | 48 | 47 | 34 | 179 |
+| last180d | 2026-06-17 | 4 | 207 | 54 | 114 | 43 | 218 |
+| 360d | 2025-12-19 | 6 | 278 | 64 | 226 | 54 | 278 |
+| last720d | 2024-12-24 | 13 | 378 | 68 | 297 | 83 | 404 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:05:37Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:56:40Z._
