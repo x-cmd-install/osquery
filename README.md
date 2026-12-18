@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,881 · **Forks**: 2,674 · **Open issues**: 3,750 · **Contributors**: 506
+- **Stars**: 23,885 · **Forks**: 2,674 · **Open issues**: 3,754 · **Contributors**: 506
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 4738 · **Open PRs**: 66 · **Closed issues**: 3317 · **Open issues**: 433 · **Commits**: 6959
+- **Releases**: 144 · **Merged PRs**: 4738 · **Open PRs**: 68 · **Closed issues**: 3317 · **Open issues**: 437 · **Commits**: 6959
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 42 | 30 | 7 | 18 | 56 |
-| last60d | 2026-10-18 | 2 | 126 | 38 | 27 | 30 | 146 |
-| 90d | 2026-09-18 | 3 | 174 | 43 | 50 | 36 | 192 |
-| last180d | 2026-06-20 | 4 | 219 | 49 | 117 | 43 | 231 |
-| 360d | 2025-12-22 | 6 | 291 | 59 | 230 | 56 | 291 |
-| last720d | 2024-12-27 | 13 | 389 | 63 | 302 | 84 | 411 |
+| 30d | 2026-11-18 | 1 | 38 | 33 | 7 | 21 | 56 |
+| last60d | 2026-10-19 | 2 | 124 | 40 | 26 | 34 | 146 |
+| 90d | 2026-09-19 | 3 | 174 | 45 | 50 | 40 | 192 |
+| last180d | 2026-06-21 | 4 | 219 | 50 | 117 | 47 | 231 |
+| 360d | 2025-12-23 | 6 | 291 | 61 | 230 | 60 | 291 |
+| last720d | 2024-12-28 | 13 | 388 | 65 | 302 | 88 | 411 |
 
 ## Release assets
 
@@ -87,6 +87,15 @@ Lowest-scoring checks:
 | [osquery_5.24.1-1.linux_amd64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_amd64.deb) | 28.5 MiB | `native/linux/x64` |
 | [osquery_5.24.1-1.linux_arm64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_arm64.deb) | 26.5 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/osquery). **9** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `5.23.1` | ⚠️ outdated |
+| Nix unstable | `5.24.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osquery` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +105,4 @@ Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:52:01Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:29:11Z._
