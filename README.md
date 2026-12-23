@@ -14,13 +14,13 @@ x install osquery
 
 ## Code insight
 
-Total: **294,251** lines of code across **1947** files in the top 5 languages.
+Total: **294,301** lines of code across **1947** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 137,244 | 23,715 | 29,880 | 1016 |
+| Cpp | 137,291 | 23,714 | 29,886 | 1016 |
 | CHeader | 99,257 | 63,477 | 26,581 | 640 |
-| CMake | 18,284 | 1,811 | 3,173 | 230 |
+| CMake | 18,287 | 1,811 | 3,173 | 230 |
 | C | 15,678 | 3,497 | 3,392 | 22 |
 | ObjectiveCpp | 6,824 | 1,043 | 1,247 | 39 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `5.25.0` (2026-10-29)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 23,895 · **Forks**: 2,679 · **Open issues**: 3,763 · **Contributors**: 509
+- **Stars**: 23,903 · **Forks**: 2,680 · **Open issues**: 3,765 · **Contributors**: 509
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 4758 · **Open PRs**: 64 · **Closed issues**: 3330 · **Open issues**: 433 · **Commits**: 6979
+- **Releases**: 144 · **Merged PRs**: 4759 · **Open PRs**: 67 · **Closed issues**: 3331 · **Open issues**: 434 · **Commits**: 6980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 42 | 29 | 13 | 22 | 62 |
-| last60d | 2026-10-23 | 2 | 127 | 37 | 32 | 35 | 143 |
-| 90d | 2026-09-23 | 3 | 188 | 42 | 58 | 40 | 206 |
-| last180d | 2026-06-25 | 3 | 236 | 48 | 111 | 46 | 246 |
-| 360d | 2025-12-27 | 6 | 309 | 59 | 239 | 60 | 311 |
-| last720d | 2025-01-01 | 12 | 403 | 62 | 311 | 86 | 421 |
+| 30d | 2026-11-23 | 1 | 42 | 32 | 14 | 23 | 63 |
+| last60d | 2026-10-24 | 2 | 126 | 40 | 33 | 36 | 144 |
+| 90d | 2026-09-24 | 3 | 189 | 45 | 59 | 41 | 207 |
+| last180d | 2026-06-26 | 3 | 237 | 51 | 112 | 47 | 247 |
+| 360d | 2025-12-28 | 6 | 310 | 62 | 240 | 61 | 312 |
+| last720d | 2025-01-02 | 12 | 404 | 65 | 312 | 87 | 422 |
 
 ## Release assets
 
@@ -87,6 +87,15 @@ Lowest-scoring checks:
 | [osquery_5.24.1-1.linux_amd64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_amd64.deb) | 28.5 MiB | `native/linux/x64` |
 | [osquery_5.24.1-1.linux_arm64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_arm64.deb) | 26.5 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/osquery). **9** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `5.23.1` | ⚠️ outdated |
+| Nix unstable | `5.24.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osquery` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +105,4 @@ Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:56Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:28Z._
