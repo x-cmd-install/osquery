@@ -48,22 +48,22 @@ x install osquery
 
 ## 流行度
 
-- **Star**: 23,903 · **Fork**: 2,680 · **开放 issue**: 3,765 · **贡献者**: 509
+- **Star**: 23,910 · **Fork**: 2,681 · **开放 issue**: 3,766 · **贡献者**: 509
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 4759 · **开放 PR**: 67 · **已关闭 issue**: 3331 · **开放 issue**: 434 · **提交数**: 6980
+- **发布数**: 144 · **已合并 PR**: 4759 · **开放 PR**: 68 · **已关闭 issue**: 3331 · **开放 issue**: 435 · **提交数**: 6980
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 42 | 32 | 14 | 23 | 63 |
-| last60d | 2026-10-24 | 2 | 126 | 40 | 33 | 36 | 144 |
-| 90d | 2026-09-24 | 3 | 189 | 45 | 59 | 41 | 207 |
-| last180d | 2026-06-26 | 3 | 237 | 51 | 112 | 47 | 247 |
-| 360d | 2025-12-28 | 6 | 310 | 62 | 240 | 61 | 312 |
-| last720d | 2025-01-02 | 12 | 404 | 65 | 312 | 87 | 422 |
+| 30d | 2026-11-24 | 1 | 41 | 33 | 14 | 24 | 63 |
+| last60d | 2026-10-25 | 2 | 125 | 41 | 33 | 36 | 144 |
+| 90d | 2026-09-25 | 3 | 189 | 46 | 59 | 42 | 207 |
+| last180d | 2026-06-27 | 3 | 237 | 52 | 112 | 48 | 247 |
+| 360d | 2025-12-29 | 6 | 309 | 63 | 240 | 62 | 312 |
+| last720d | 2025-01-03 | 12 | 404 | 66 | 312 | 88 | 421 |
 
 ## Release 资产
 
@@ -87,15 +87,6 @@ x install osquery
 | [osquery_5.24.1-1.linux_amd64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_amd64.deb) | 28.5 MiB | `native/linux/x64` |
 | [osquery_5.24.1-1.linux_arm64.deb](https://github.com/osquery/osquery/releases/download/5.24.1/osquery_5.24.1-1.linux_arm64.deb) | 26.5 MiB | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/osquery) 上共有 **21** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `5.23.1` | ⚠️ outdated |
-| Nix unstable | `5.24.1` | ✅ latest |
-
 ## 改进这些数据
 
 osquery 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `osquery` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -105,4 +96,4 @@ osquery 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:31:29Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:12:01Z._
