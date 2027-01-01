@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,933 · **Forks**: 2,692 · **Open issues**: 3,770 · **Contributors**: 515
+- **Stars**: 23,936 · **Forks**: 2,692 · **Open issues**: 3,770 · **Contributors**: 515
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 4796 · **Open PRs**: 47 · **Closed issues**: 3344 · **Open issues**: 426 · **Commits**: 7017
+- **Releases**: 144 · **Merged PRs**: 4796 · **Open PRs**: 49 · **Closed issues**: 3344 · **Open issues**: 426 · **Commits**: 7017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 62 | 22 | 13 | 23 | 77 |
-| last60d | 2026-11-01 | 1 | 136 | 27 | 33 | 35 | 163 |
-| 90d | 2026-10-02 | 3 | 217 | 29 | 60 | 43 | 239 |
-| last180d | 2026-07-04 | 3 | 272 | 34 | 115 | 48 | 283 |
-| 360d | 2026-01-05 | 6 | 345 | 44 | 245 | 61 | 348 |
-| last720d | 2025-01-10 | 12 | 441 | 46 | 315 | 85 | 458 |
+| 30d | 2026-12-02 | 1 | 62 | 24 | 13 | 23 | 77 |
+| last60d | 2026-11-02 | 1 | 135 | 29 | 33 | 34 | 163 |
+| 90d | 2026-10-03 | 3 | 217 | 31 | 60 | 43 | 239 |
+| last180d | 2026-07-05 | 3 | 272 | 36 | 115 | 48 | 283 |
+| 360d | 2026-01-06 | 6 | 345 | 46 | 245 | 61 | 348 |
+| last720d | 2025-01-11 | 12 | 441 | 48 | 315 | 85 | 458 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for osquery lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:17Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:00:52Z._
